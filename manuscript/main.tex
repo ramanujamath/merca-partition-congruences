@@ -1,0 +1,81 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,array}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[capitalise,nameinlink]{cleveref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Hp}{\mathbb{H}}
+\newcommand{\SL}{\mathrm{SL}_2(\Z)}
+\newcommand{\G}[1]{\Gamma_0(#1)}
+\newcommand{\leg}[2]{\left(\frac{#1}{#2}\right)}
+\newcommand{\coef}[1]{[q^{#1}]}
+\newcommand{\Rset}{\mathcal R}
+\newcommand{\Tset}{\mathcal T}
+\newcommand{\Eis}{\mathcal E}
+\newcommand{\St}{\mathrm{St}}
+\newcommand{\vth}{\vartheta}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\lcm}{\operatorname{lcm}}
+
+\title[Modular proofs of Merca's partition congruences]{Modular proofs of Merca's partition congruences\\ and quadratic-character proportionalities}
+\author{}
+\date{\today}
+\subjclass[2020]{Primary 11P83; Secondary 11F11, 11F33, 05A17}
+\keywords{partitions, sums of parts, partition congruences, eta quotients, Eisenstein series, Sturm bound}
+
+\begin{document}
+
+\begin{abstract}
+For a positive integer $m$ let $A_m(n)$ be $1/m$ times the sum of all parts divisible by $m$, taken over all
+partitions of $n$; equivalently $A_m(n)=\sum_{r\ge1}\sigma_1(r)p(n-mr)$. Merca conjectured that $A_m(n)$
+vanishes modulo $\ell\in\{5,7,11,13\}$ on certain unions of arithmetic progressions. We prove these
+conjectures and correct one residue in the published lists. The residue classes are described uniformly
+by two quadratic characters. The proof combines a holomorphic eta-quotient lift of the partition generating
+function, a weight-two Eisenstein series, and quadratic-character projections, which together give an
+explicit Sturm bound for each pair of primes. The same method proves proportionality congruences
+$24mA_m(n)\equiv(m+24n-1)p(n)\pmod\ell$ on quadratic-character classes. For the pairs $(5,11)$ and $(11,23)$
+these hold without any condition modulo~$\ell$. The exceptional pairs $(\ell,m)=(5,2)$ and $(13,13)$ are
+treated separately.
+\end{abstract}
+
+\maketitle
+
+\input{sections/01-introduction}
+\input{sections/02-preliminaries}
+\input{sections/03-lift}
+\input{sections/04-projections}
+\input{sections/05-proofs}
+\input{sections/06-exceptional}
+\input{sections/07-computations}
+
+\section*{Declarations}
+\noindent\textbf{Funding.} Not applicable.
+
+\noindent\textbf{Competing interests.} The author declares no competing interests.
+
+\noindent\textbf{Data and code availability.} No empirical data were used. The finite coefficient
+computations that form part of the proofs are reproduced by the programs in the accompanying repository
+(\cref{sec:computations}).
+
+\noindent\textbf{Use of AI-assisted tools.} ChatGPT assisted with research exploration, language editing and
+manuscript preparation. Claude (Anthropic) assisted with revising the exposition and writing the verification
+programs. The author reviewed the manuscript and takes
+responsibility for the mathematical claims, proofs and references.
+
+\input{sections/references}
+\end{document}

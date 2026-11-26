@@ -1,0 +1,22 @@
+== exceptional pairs (5,2), (13,13) and the modulo-13 corollary ==
+  [ok]   K_2: weight 7, q-order 43, mod-24 conditions hold
+  [ok]   K_2 is cuspidal on Gamma0(160): orders at 1/c, c | 160: ['4', '4', '4', '4', '8', '4', '13', '4', '15', '8', '33', '43']
+  [ok]   Y_2: weight 2, orders at 1/c, c | 40: ['1', '1', '2', '0', '8', '0', '0', '0']
+  [ok]   characters: K_2 has (-2/.) (conductor 8), Y_2 has (5/.) (conductor 5)
+  [ok]   Y_2 = 1 mod 5
+  [ok]   F_2 = q^43 (q^80;q^80)^9 (q^160;q^160)^2 sum A_2(n) q^(8n) mod 5 through q^16043
+  [ok]   xi(43+8n) = -i for even n and +i for odd n (xi even, quartic, xi(3) = i)
+  [ok]   P_0, P_1 are the indicators of 0 and 1 in F_5
+  [ok]   even n with 43+8n = 0 mod 5 and odd n with 43+8n = 1 mod 5 are exactly n = 4, 1 mod 10
+  [ok]   [SL2:Gamma_2] = 9216, Sturm bound 25344, range n <= 3162, 633 selected indices
+  [ok]   finite hypothesis: A_2(n) = 0 mod 5 for all selected n <= 3162
+  [ok]   A_2(10n+1) = A_2(10n+4) = 0 mod 5 for all 10n+4 <= 1000000
+  [ok]   Zuckerman: sum p(13n+6) q^n = 11 (q^13;q^13)/(q;q)^2 mod 13 through q^76922
+  [ok]   A_13(13n+6) = (n/2) p(13n+6) mod 13
+  [ok]   A_13(169n+6) = 0 mod 13 for 169n+6 <= 1000000
+  [ok]   Zuckerman prefactors after 11 are divisible by 13
+  [ok]   (1.10), m = 5: 24m A_m(n) = (m+24n-1) p(n) mod 13 on all selected n <= 1000000
+  [ok]   24 A_5(65n + r) = p(65n + r) mod 13 for r in [6, 32]
+  [ok]   (1.10), m = 7: 24m A_m(n) = (m+24n-1) p(n) mod 13 on all selected n <= 1000000
+  [ok]   24 A_7(91n + r) = p(91n + r) mod 13 for r in [32, 45, 71]
+-- exceptional pairs (5,2), (13,13) and the modulo-13 corollary: 20 passed, 0 failed

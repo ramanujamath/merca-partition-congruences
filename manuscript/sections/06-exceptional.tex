@@ -1,0 +1,97 @@
+\section{The exceptional pairs}\label{sec:exceptional}
+
+\subsection{The pair $(5,2)$}
+The Legendre-symbol projection used above requires $m$ to be an odd prime different from $\ell$. For $m=2$ the
+relevant progressions are $n\equiv1,4\pmod{10}$, and the parity of $n$ has to be separated by a different character.
+Define
+\[
+  \mathcal K=\frac{\eta(8\tau)^4\eta(80\tau)^9\eta(160\tau)^2}{\eta(40\tau)},\qquad
+  \mathcal Y=\frac{\eta(8\tau)^5}{\eta(40\tau)},\qquad
+  \mathcal B=E_2(16\tau)-5E_2(80\tau),\qquad
+  \mathcal F=\mathcal K\,(4\mathcal Y+\mathcal B).
+\]
+
+\begin{lemma}\label{lem:52}
+$\mathcal K\in S_7(\G{160},\chi_{-8})$ and $\mathcal Y\in M_2(\G{40},\chi_5)$. Hence $\mathcal F$ is a form of weight $9$ on
+$\G{160}\cap\ker\chi_5$. Modulo $5$,
+\begin{equation}\label{eq:F52}
+  \mathcal Y\equiv1,\qquad \mathcal F\equiv q^{43}(q^{80};q^{80})_\infty^9(q^{160};q^{160})_\infty^2\sum_{n\ge0}A_2(n)\,q^{8n}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For $\mathcal K$: the weight is $7$, $\sum\delta r_\delta=1032=24\cdot43$, $\sum(160/\delta)r_\delta=96$, and
+$\prod\delta^{r_\delta}=2^{55}5^{10}$, so the character is $\leg{-2}{\cdot}=\chi_{-8}$. The orders at the cusps $1/c$,
+$c=1,2,4,5,8,10,16,20,32,40,80,160$, are $4,4,4,4,8,4,13,4,15,8,33,43$, so $\mathcal K$ is cuspidal. For
+$\mathcal Y$: the weight is $2$, $\sum\delta r_\delta=0$, $\sum(40/\delta)r_\delta=24$, the character is $\chi_5$, and the
+orders at $c=1,2,4,5,8,10,20,40$ are $1,1,2,0,8,0,0,0$. By \ref{F:frob}, $\eta(8\tau)^5\equiv\eta(40\tau)$, so
+$\mathcal Y\equiv1$ and $\mathcal K\equiv q^{43}(q^{80};q^{80})^9_\infty(q^{160};q^{160})^2_\infty/(q^8;q^8)_\infty$. Also
+$4\mathcal Y+\mathcal B\equiv5-24S(q^{16})\equiv-24S(q^{16})\equiv S(q^{16})$. Since
+$P(q^8)S(q^{16})=\sum A_2(n)q^{8n}$, this gives \eqref{eq:F52}.
+\end{proof}
+
+All exponents of $\mathcal F$ are of the form $e=43+8n$, since $\mathcal K\in q^{43}\Z[[q^8]]$ and $\mathcal Y,\mathcal B\in\Z[[q^8]]$.
+Let $\xi$ be the even primitive quartic character modulo $16$ with $\xi(3)=i$. Then $\xi(43+8n)=-i$ for even $n$ and
+$\xi(43+8n)=i$ for odd $n$. Hence
+\[
+  \mathcal F_{\mathrm{even}}=\tfrac12(\mathcal F+i\,\mathcal F\otimes\xi),\qquad \mathcal F_{\mathrm{odd}}=\tfrac12(\mathcal F-i\,\mathcal F\otimes\xi)
+\]
+keep the terms with $n$ even, respectively odd. The twist is applied to each of the summands $\mathcal K\mathcal B$
+(character $\chi_{-8}$) and $4\mathcal K\mathcal Y$ (character $\chi_{-8}\chi_5$) separately. By \ref{F:twist} each twist has level
+dividing $\lcm(160,40\cdot16,16^2)=1280$. Since $\xi^2=\chi_8$, the four characters
+$\chi_{-8},\chi_{-8}\chi_5,\chi_{-8}\chi_8,\chi_{-8}\chi_5\chi_8$ all restrict to $\chi_{-8}$ on
+$\Gamma_2=\G{1280}\cap\ker\chi_5\cap\ker\chi_8$.
+
+Over $\F_5$ the polynomials $P_0(X)=1-X^4$ and $P_1(X)=1-(X-1)^4$ are the indicator functions of $0$ and $1$. Since
+$43+8n\equiv3+3n\pmod5$, the even $n$ with $e\equiv0$ and the odd $n$ with $e\equiv1$ are exactly
+$n\equiv4,1\pmod{10}$. To realize $P_b(\vth)$ by modular forms we use the operator
+\[
+  \mathcal D_vf=E_4\Bigl(\vth f-\frac v{12}E_2f\Bigr)+\frac v{12}E_6f\equiv\vth f\pmod5,
+\]
+which raises the weight $v$ by $6$. Let $\mathcal F_{b,0}=\mathcal F_b$, $\mathcal F_{b,j}=\mathcal D_{9+6(j-1)}\mathcal F_{b,j-1}$ for
+$b\in\{\mathrm{even},\mathrm{odd}\}$, write $c_{b,j}=\coef{X^j}P_b(X)$, and put
+\[
+  \mathcal H=\sum_{j=0}^4\mathcal Y^{12-3j}\bigl(c_{0,j}\mathcal F_{\mathrm{even},j}+c_{1,j}\mathcal F_{\mathrm{odd},j}\bigr).
+\]
+Every summand has weight $33$ on $\Gamma_2$ with character $\chi_{-8}$. Modulo a prime $\mathfrak p$ of $\Z[i]$ above
+$5$,
+\[
+  \mathcal H\equiv q^{43}(q^{80};q^{80})^9_\infty(q^{160};q^{160})^2_\infty\sum_{n\equiv1,4\ (10)}A_2(n)q^{8n}.
+\]
+
+\begin{proof}[Proof of \eqref{eq:exceptional} for $(5,2)$]
+$[\SL:\G{1280}]=2304$, so $[\SL:\Gamma_2]=9216$. Applying \ref{F:sturm} to $\mathcal H^2$ (weight $66$, trivial
+character), it suffices that the coefficients of $\mathcal H$ vanish modulo $\mathfrak p$ through
+$33\cdot9216/12=25344$, that is, that $A_2(n)\equiv0\pmod5$ for $n\le\lfloor(25344-43)/8\rfloor=3162$ with
+$n\equiv1,4\pmod{10}$. There are $633$ such $n$, and all vanish (\cref{sec:computations}). Hence $\mathcal H\equiv0$
+modulo both primes above $5$. The unit factor can be removed, which gives $A_2(10n+1)\equiv A_2(10n+4)\equiv0$.
+\end{proof}
+
+\subsection{The pair $(13,13)$}
+Here the proof is classical and gives a stronger congruence. Write $P_6(q)=\sum_{n\ge0}p(13n+6)q^n$. Zuckerman's
+$13$-dissection \cite{Zuckerman} expresses $P_6$ as a sum of seven eta-product terms with integer prefactors
+$11,468,6422,43940,171366,371293,371293$, all but the first divisible by $13$. Hence
+\begin{equation}\label{eq:zuck}
+  P_6(q)\equiv11\,\frac{(q^{13};q^{13})_\infty}{(q;q)_\infty^2}\pmod{13};
+\end{equation}
+see also \cite{BilgiciEkin}.
+
+\begin{proposition}\label{prop:1313}
+For all $n\ge0$, $A_{13}(13n+6)\equiv\frac n2\,p(13n+6)\pmod{13}$. In particular $A_{13}(169n+6)\equiv0\pmod{13}$.
+\end{proposition}
+
+\begin{proof}
+By \eqref{eq:Am}, $\sum_nA_{13}(13n+6)q^n=P_6(q)S(q)$. Since $\vth(q;q)_\infty^{-2}=2S(q)(q;q)_\infty^{-2}$ and
+$\vth(q^{13};q^{13})_\infty\equiv0\pmod{13}$, \eqref{eq:zuck} gives $\vth P_6\equiv2P_6S\pmod{13}$. Comparing
+coefficients gives the first claim, and $13\mid n$ gives the second.
+\end{proof}
+
+\begin{proof}[Proof of \cref{cor:mod13}]
+For $\ell=13$ and $m\in\{5,7\}$ we have $\leg{-m}{13}=-1$, so the admissible classes in \cref{thm:prop} are $0$ and the
+six nonresidues, that is, $D\bmod13\in\{0,2,5,6,7,8,11\}$. Also $\eps_{13,5}=-1$ and $\eps_{13,7}=1$. For
+$D\equiv0\pmod{13}$, dividing \eqref{eq:prop} by $m$ gives $24A_m(n)\equiv p(n)$. The listed progressions are the
+classes $n\equiv6\pmod{13}$ (that is, $24n\equiv1$) with the prescribed value of $\leg{24n-1}m$, computed by the
+Chinese remainder theorem. For $D\equiv-m$ the right side vanishes, which recovers Merca's Conjecture~12.
+\end{proof}
+
+This completes the proof of \cref{thm:main}.

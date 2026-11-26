@@ -1,0 +1,101 @@
+\section{Extracting the residue classes}\label{sec:projections}
+
+The condition on $\leg{24n-1}{m}$ is imposed by a quadratic twist at $m$, and the residue of $24n-1$ modulo
+$\ell$ by a projection built from twists modulo $\ell$. By \cref{lem:lift}, both act on the exponents $e=s+24n$ through
+$e\equiv24n-1$.
+
+\begin{lemma}[Levels]\label{lem:levels}
+Let $N_1=24\ell m^2$ and $N_2=24\ell^2m^2$.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $G_{\ell,m}\otimes\psi_m$ and $G_{\ell,m}\otimes\psi_m^2=G_{\ell,m}-G_{\ell,m}|U_mV_m$ lie in
+  $M_w(\G{N_1},\chi_{\ell,m})$.
+\item If $f\in M_w(\G{N_1},\chi_{\ell,m})$ and $\rho$ is a character modulo $\ell$, then
+  $f\otimes\rho\in M_w(\G{N_2},\chi_{\ell,m}\rho^2)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) By \ref{F:twist} with $N=24\ell m$, $c_\chi=m$ and $r=m$, the level is $\lcm(24\ell m,m^2,m^2)=N_1$, and the
+character is $\chi_{\ell,m}\psi_m^2=\chi_{\ell,m}$ on units. For the principal character, $U_m$ preserves level $N_0$
+since $m\mid N_0$, and $V_m$ raises it to $mN_0=N_1$. (ii) For primitive $\rho$ the level is
+$\lcm(N_1,\ell m,\ell^2)=N_2$. For principal $\rho$, $f-f|U_\ell V_\ell$ has level $\ell N_1=N_2$.
+\end{proof}
+
+For $\eps\in\{\pm1\}$ define
+\begin{equation}\label{eq:Q}
+  Q_{m,\eps}f=\tfrac12\bigl(f\otimes\psi_m^2+\eps\,f\otimes\psi_m\bigr),
+\end{equation}
+which keeps exactly the coefficients with $\psi_m(e)=\eps$. For $t\in\F_\ell$ let $\Pi_t$ keep the coefficients with
+$e\equiv t\pmod\ell$:
+\[
+  \Pi_tf=\frac1{\ell-1}\sum_{\rho\bmod\ell}\overline{\rho(t)}\,f\otimes\rho\quad(t\ne0),\qquad \Pi_0f=f|U_\ell V_\ell .
+\]
+
+\begin{lemma}[Projection]\label{lem:projection}
+Let $\Gamma_{\ell,m}=\{\gamma\in\G{N_2}:\ d(\gamma)^2\equiv1\pmod\ell\}$. For every $\eps$ and $t$ the form
+\[
+  H_{\ell,m,\eps,t}=\Pi_t\,Q_{m,\eps}\,G_{\ell,m}
+\]
+is a holomorphic modular form of weight $w$ on $\Gamma_{\ell,m}$ with character $\chi_{\ell,m}$. Its coefficients are
+selected coefficients of $G_{\ell,m}$, so they are integers. Moreover
+\[
+  [\SL:\G{N_2}]=48\ell m(\ell+1)(m+1),\qquad [\SL:\Gamma_{\ell,m}]=24(\ell-1)\ell(\ell+1)m(m+1).
+\]
+\end{lemma}
+
+\begin{proof}
+By \cref{lem:levels}, all summands lie in spaces of level $N_2$ with characters $\chi_{\ell,m}\rho^2$, and every
+$\rho^2$ is trivial on $\Gamma_{\ell,m}$. The map $\G{N_2}\to\F_\ell^\times$, $\gamma\mapsto d$, is surjective, and
+$d^2=1$ has two solutions, so $[\G{N_2}:\Gamma_{\ell,m}]=(\ell-1)/2$. The first index follows from
+$[\SL:\G N]=N\prod_{p\mid N}(1+1/p)$. Orthogonality of characters shows that $H$ is the coefficient selection.
+\end{proof}
+
+Applying \ref{F:sturm} to $H^2$, which has trivial character and weight $2w$ on $\Gamma_{\ell,m}$, gives the following.
+If the coefficients of $H$ vanish modulo $\ell$ through
+\begin{equation}\label{eq:sturm}
+  \St_{\ell,m}=\frac{w}{12}[\SL:\Gamma_{\ell,m}]=(a+\ell+2)(\ell-1)\ell(\ell+1)m(m+1),
+\end{equation}
+then those of $H^2$ vanish through $2\St_{\ell,m}$, hence $H^2\equiv0$, and so $H\equiv0\pmod\ell$.
+
+\begin{proposition}[Projected identity]\label{prop:projected}
+For $\eps\in\{\pm1\}$ and $t\in\F_\ell$ put
+\[
+  \mathbf A_{\eps,t}(x)=\sum_{\substack{n\ge0,\ 24n-1\equiv t\ (\ell)\\ \leg{24n-1}{m}=\eps}}A_m(n)x^n,\qquad
+  \mathbf P_{\eps,t}(x)=\sum_{\substack{n\ge0,\ 24n-1\equiv t\ (\ell)\\ \leg{24n-1}{m}=\eps}}p(n)x^n .
+\]
+Then
+\begin{equation}\label{eq:projected}
+\begin{split}
+  H_{\ell,m,\eps,t}\equiv q^s\,\Omega(q^{24\ell m})\Bigl(&24m\,\mathbf A_{\eps,t}(q^{24})\\
+  &-(m+t)\,\mathbf P_{\eps,t}(q^{24})\Bigr)\pmod\ell .
+\end{split}
+\end{equation}
+In particular, for $t=-m$, and for $t=0$ when $\ell\in\{5,7,11\}$, the right side is
+$24m\,q^s\Omega(q^{24\ell m})\mathbf A_{\eps,t}(q^{24})$.
+\end{proposition}
+
+\begin{proof}
+The exponents of $\Omega(q^{24\ell m})$ are divisible by $24\ell m$, so multiplication by it commutes with both
+projections. On the selected classes the factor $m+24n-1$ in \eqref{eq:lift} equals $m+t$ modulo $\ell$. For
+$t=-m$ it vanishes. For $t=0$ and $\ell\in\{5,7,11\}$, $24n-1\equiv0\pmod\ell$ means $n\equiv4,5,6$ modulo
+$5,7,11$, and Ramanujan's congruences give $p(n)\equiv0$.
+\end{proof}
+
+\begin{theorem}[Finite criterion]\label{thm:criterion}
+Let $\ell,m\ge5$ be distinct primes, $\eps\in\{\pm1\}$, $t\in\F_\ell$, and $J_{\ell,m}=\lfloor(\St_{\ell,m}-s)/24\rfloor$.
+If
+\[
+  c_m(n)=24mA_m(n)-(m+24n-1)p(n)\equiv0\pmod\ell
+\]
+for every $0\le n\le J_{\ell,m}$ with $24n-1\equiv t\pmod\ell$ and $\leg{24n-1}m=\eps$, then the same holds for every
+$n\ge0$ with these two properties. For $t=-m$, and for $t=0$ when $\ell\in\{5,7,11\}$, the condition reads
+$A_m(n)\equiv0\pmod\ell$.
+\end{theorem}
+
+\begin{proof}
+By \eqref{eq:projected} and since $\Omega$ has constant term $1$, the coefficient of $q^{s+24N}$ in
+$H_{\ell,m,\eps,t}$ is a $\Z$-linear combination of the selected $c_m(n)$ with $n\le N$. All other coefficients
+vanish. Hence the hypothesis makes all coefficients through $q^{s+24J_{\ell,m}}$, and therefore through
+$q^{\St_{\ell,m}}$, vanish modulo $\ell$. By the remark after \cref{lem:projection}, $H\equiv0$. Since
+$\Omega(q^{24\ell m})$ is a unit in $\F_\ell[[q]]$, \eqref{eq:projected} gives the conclusion.
+\end{proof}

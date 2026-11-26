@@ -1,0 +1,26 @@
+\section{The computations}\label{sec:computations}
+
+All finite computations are reproduced by the programs in the directory \texttt{verification/} of the accompanying
+repository. Partition numbers modulo $\ell$ are obtained by inverting Euler's product $(q;q)_\infty$, with the
+pentagonal theorem and Newton iteration over $\F_\ell$. Values of $\sigma_1$ come from a sieve, and $A_m(n)$ from the
+convolution \eqref{eq:Am}. Products of series are computed by floating-point FFT on centred residues; this is exact
+because every intermediate value stays below $2^{50}$. Exact small values, such as $A_{11}(22)=59$, are computed in
+integer arithmetic.
+
+\begin{center}
+\small
+\begin{tabular}{p{0.5\textwidth}l}
+\toprule
+statement & program\\
+\midrule
+\cref{lem:K} (all cusp orders, characters), \cref{lem:lift}, \cref{lem:projection} (indices), \cref{tab:cert}, \cref{thm:main,thm:prop} for the nineteen pairs, \cref{prop:allclass,cor:allclass} & \texttt{check\_certificates.py}\\
+\cref{prop:size}, \cref{rem:correction}, completeness of $\Rset_{\ell,m}$ & \texttt{check\_residue\_sets.py}\\
+\cref{lem:52}, the $(5,2)$ certificate, \eqref{eq:zuck}, \cref{prop:1313,cor:mod13} & \texttt{check\_exceptional.py}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Every finite hypothesis used in the proofs (the columns ``zero'' and ``relation'' of \cref{tab:cert}, the $412$ and
+$6799$ checks of \cref{prop:allclass}, and the $633$ checks for $(5,2)$) is verified. In addition, the programs check
+\cref{thm:main,thm:prop}, \eqref{eq:exceptional} and \cref{cor:mod13} for all $n\le10^6$. These additional checks are
+consistency tests and are not used in the proofs.

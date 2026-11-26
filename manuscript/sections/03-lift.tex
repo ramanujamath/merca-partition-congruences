@@ -1,0 +1,70 @@
+\section{A holomorphic modular lift}\label{sec:lift}
+
+The Lambert series \eqref{eq:Am} is not a holomorphic modular form of positive weight. We construct one whose
+coefficients agree with $c_m(n)$ modulo $\ell$, so that a Sturm bound applies.
+
+\subsection{The eta quotient}
+Fix distinct primes $\ell,m\ge5$. Let $a$ be the least positive integer with
+\begin{equation}\label{eq:a}
+  a\ge m/\ell\qquad\text{and}\qquad a\equiv\ell m\pmod{24},
+\end{equation}
+so that $a$ is odd, and put
+\begin{equation}\label{eq:params}
+  N_0=24\ell m,\qquad s=a\ell m-1,\qquad k=\frac{a+\ell-2}{2},\qquad w=k+2=\frac{a+\ell+2}{2},
+\end{equation}
+\begin{equation}\label{eq:K}
+  K_{\ell,m}(\tau)=\frac{\eta(24\tau)^{\ell-1}\,\eta(24\ell m\tau)^a}{\eta(24\ell\tau)},\qquad
+  \Omega(x)=\prod_{j\ge1}(1-x^j)^a .
+\end{equation}
+
+\begin{lemma}\label{lem:K}
+$K_{\ell,m}\in M_k(\G{N_0},\chi_{\ell,m})$, where $\chi_{\ell,m}(d)=\leg{(-1)^km}{d}$. Moreover $(-1)^km$ is a
+fundamental discriminant, so $\chi_{\ell,m}$ is primitive of conductor $m$.
+\end{lemma}
+
+\begin{proof}
+The exponents are $r_{24}=\ell-1$, $r_{24\ell}=-1$, $r_{N_0}=a$, so the weight is $k$. Next,
+$\sum\delta r_\delta=24(a\ell m-1)$, and
+$\sum(N_0/\delta)r_\delta=\ell m(\ell-1)-m+a\equiv m(\ell^2-1)\equiv0\pmod{24}$, using $a\equiv\ell m$ and
+$\ell^2\equiv1\pmod{24}$. Since $a$ and $\ell$ are odd,
+$\prod\delta^{r_\delta}=24^{\ell+a-2}\ell^{a-1}m^a$ lies in the square class of $m$. So \ref{F:eta} gives the
+character $\leg{(-1)^km}{d}$. From $a\equiv\ell m\pmod4$ we get $2k\equiv\ell(m+1)-2\pmod4$, so $k$ is even if
+$m\equiv1$ and odd if $m\equiv3\pmod4$. In both cases $(-1)^km\equiv1\pmod4$, and $(-1)^km$ is a fundamental
+discriminant.
+
+For the cusp orders, let the cusp have denominator $c\mid N_0$, and write $\gcd(c,24)=c'$,
+$\gcd(c,m)=d$, $\gcd(c,\ell)=h$. The sum in \ref{F:eta} equals
+\[
+  \frac{c'^2}{24}\Bigl(\ell-1-\frac{h^2}{\ell}+\frac{a\,d^2h^2}{\ell m}\Bigr).
+\]
+For $h=1$ the bracket exceeds $\ell-2>0$. For $h=\ell$ it equals $-1+a\ell d^2/m\ge-1+a\ell/m\ge0$ by
+\eqref{eq:a}. Hence all orders are nonnegative.
+\end{proof}
+
+\subsection{The lift}
+Put
+\begin{equation}\label{eq:Eis}
+  \Eis_m(\tau)=E_2(24\tau)-mE_2(24m\tau)\in M_2(\G{24m}),\qquad G_{\ell,m}=K_{\ell,m}\,\Eis_m .
+\end{equation}
+By \eqref{eq:E2m} and \cref{lem:K}, $G_{\ell,m}\in M_w(\G{N_0},\chi_{\ell,m})$, and it has integer coefficients.
+
+\begin{lemma}[The lift]\label{lem:lift}
+Modulo $\ell$,
+\begin{equation}\label{eq:lift}
+  K_{\ell,m}\equiv q^s\,\Omega(q^{24\ell m})\,P(q^{24}),\qquad
+  G_{\ell,m}\equiv q^s\,\Omega(q^{24\ell m})\sum_{n\ge0}c_m(n)\,q^{24n}.
+\end{equation}
+Every exponent occurring in $K_{\ell,m}$ or $G_{\ell,m}$ is of the form $e=s+24n$ with $n\ge0$, and then
+$e\equiv24n-1\pmod{\ell m}$.
+\end{lemma}
+
+\begin{proof}
+The $q$-order of $K_{\ell,m}$ is $\frac1{24}\sum\delta r_\delta=s$. By \ref{F:frob},
+$(q^{24};q^{24})_\infty^{\ell-1}/(q^{24\ell};q^{24\ell})_\infty\equiv1/(q^{24};q^{24})_\infty=P(q^{24})$, which gives the
+first congruence. Multiplying by $\Eis_m$ and applying \cref{lem:PE} with $q$ replaced by $q^{24}$ gives the second.
+All factors other than $q^s$ are series in $q^{24}$, and $s\equiv-1\pmod{\ell m}$.
+\end{proof}
+
+Logarithmic differentiation of \eqref{eq:K} gives
+$\vth K_{\ell,m}/K_{\ell,m}=(\ell-1)E_2(24\tau)-\ell E_2(24\ell\tau)+a\ell mE_2(24\ell m\tau)\equiv-E_2(24\tau)\pmod\ell$. This is
+another way to see why the factor $m+24n-1$ appears in \eqref{eq:lift}.

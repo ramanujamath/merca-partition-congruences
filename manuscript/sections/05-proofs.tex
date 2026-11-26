@@ -1,0 +1,94 @@
+\section{Proofs for the nineteen pairs}\label{sec:proofs}
+
+\Cref{tab:cert} lists, for each pair, the integer $a$ of \eqref{eq:a}, the Sturm bound $\St_{\ell,m}$ of
+\eqref{eq:sturm}, the cutoff $J_{\ell,m}$, and the numbers of indices $n\le J_{\ell,m}$ that have to be checked.
+The column ``zero'' counts the $n$ with $24n-1\bmod\ell\in\Tset_{\ell,m}$ and $\leg{24n-1}m=\eps_{\ell,m}$, as needed for
+\cref{thm:main}. The column ``relation'' counts the $n$ satisfying \eqref{eq:propcond}, or only its first
+condition for $(5,11)$ and $(11,23)$, as needed for \cref{thm:prop}.
+
+\begin{table}[ht]
+\caption{Finite certificates for the nineteen pairs.}\label{tab:cert}
+\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{rrrrrrr}
+\toprule
+$\ell$ & $m$ & $a$ & $\St_{\ell,m}$ & $J_{\ell,m}$ & zero & relation\\
+\midrule
+5 & 7 & 11 & 120\,960 & 5\,024 & 861 & 1\,291\\
+5 & 11 & 7 & 221\,760 & 9\,224 & 1\,677 & 4\,192\\
+5 & 13 & 17 & 524\,160 & 21\,794 & 4\,023 & 6\,034\\
+5 & 17 & 13 & 734\,400 & 30\,554 & 5\,753 & 8\,627\\
+5 & 23 & 19 & 1\,722\,240 & 71\,669 & 13\,713 & 20\,566\\
+5 & 31 & 11 & 2\,142\,720 & 89\,209 & 17\,264 & 25\,895\\
+5 & 37 & 17 & 4\,049\,280 & 168\,589 & 32\,806 & 49\,208\\
+5 & 41 & 13 & 4\,132\,800 & 172\,089 & 33\,580 & 50\,366\\
+5 & 47 & 19 & 7\,038\,720 & 293\,094 & 57\,375 & 86\,057\\
+5 & 61 & 17 & 10\,892\,160 & 453\,624 & 89\,236 & 133\,853\\
+5 & 71 & 19 & 15\,949\,440 & 664\,279 & 130\,989 & 196\,478\\
+7 & 5 & 11 & 201\,600 & 8\,384 & 958 & 1\,916\\
+7 & 13 & 19 & 1\,712\,256 & 71\,272 & 9\,399 & 18\,797\\
+7 & 19 & 13 & 2\,808\,960 & 116\,968 & 15\,830 & 31\,660\\
+7 & 29 & 11 & 5\,846\,400 & 243\,507 & 33\,586 & 67\,171\\
+7 & 43 & 13 & 13\,985\,664 & 582\,573 & 81\,288 & 162\,576\\
+11 & 23 & 13 & 18\,944\,640 & 789\,223 & 68\,628 & 377\,455\\
+13 & 5 & 17 & 2\,096\,640 & 87\,314 & 2\,687 & 18\,806\\
+13 & 7 & 19 & 4\,158\,336 & 173\,192 & 5\,710 & 39\,967\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}[Proof of \cref{thm:main} for the nineteen pairs]
+Fix $(\ell,m)$ and $\eps=\eps_{\ell,m}$. For each $t\in\Tset_{\ell,m}$ the hypotheses of \cref{thm:criterion} hold:
+$A_m(n)\equiv0\pmod\ell$ at all the selected $n\le J_{\ell,m}$ counted in the column ``zero''
+(\cref{sec:computations}). Hence $A_m(n)\equiv0$ whenever $24n-1\bmod\ell\in\Tset_{\ell,m}$ and
+$\leg{24n-1}m=\eps_{\ell,m}$. By \eqref{eq:Rset} these $n$ are exactly the $n\equiv r\pmod{\ell m}$ with
+$r\in\Rset_{\ell,m}$.
+\end{proof}
+
+\begin{proof}[Proof of \cref{thm:prop}]
+Fix $(\ell,m)$ and $\eps=\eps_{\ell,m}$. The admissible classes $t=D\bmod\ell$ are $0$ and the $(\ell-1)/2$ nonzero
+classes with $\leg t\ell=\leg{-m}\ell$. For each of them, \cref{thm:criterion} applies with the finite checks counted
+in the column ``relation'', all of which pass. For $(5,11)$ and $(11,23)$ see \cref{prop:allclass}.
+\end{proof}
+
+The restriction to the classes in \eqref{eq:propcond} is essential. On the other classes, the congruence
+\eqref{eq:prop} fails for most $n$ (between $78\%$ and $92\%$ of them, depending on the pair, in the range
+$n\le10^6$).
+
+\subsection{The two all-class pairs}
+\begin{proposition}\label{prop:allclass}
+For $(\ell,m)=(5,11)$ and $(11,23)$, $Q_{m,-1}G_{\ell,m}\equiv0\pmod\ell$. Consequently \eqref{eq:prop} holds for
+every $n$ with $\leg{24n-1}m=-1$, without any condition modulo $\ell$.
+\end{proposition}
+
+\begin{proof}
+By \cref{lem:levels}, $Q=Q_{m,-1}G_{\ell,m}\in M_w(\G{N_1},\chi_{\ell,m})$, and no projection modulo $\ell$ is needed.
+Since $[\SL:\G{N_1}]=48m(\ell+1)(m+1)$, Sturm's bound for $Q^2$ in weight $2w$ is twice
+$\frac w{12}[\SL:\G{N_1}]=2(a+\ell+2)m(\ell+1)(m+1)$. This is $22176$ for $(5,11)$, with $a=7$, $s=384$, and
+$344448$ for $(11,23)$, with $a=13$, $s=3288$. The corresponding cutoffs are $908$ and $14215$. The
+coefficient identity
+$Q\equiv q^s\Omega(q^{24\ell m})\sum_{\leg{24n-1}m=-1}c_m(n)q^{24n}$ and the $412$, respectively $6799$, checks
+$c_m(n)\equiv0$ give $Q\equiv0$.
+\end{proof}
+
+\begin{corollary}\label{cor:allclass}
+For $(\ell,m)=(5,11)$ and $(11,23)$ one has $G_{\ell,m}\otimes\psi_m\equiv G_{\ell,m}-G_{\ell,m}|U_mV_m\pmod\ell$, and
+\[
+  A_m(n)\equiv n\,p(n)\pmod\ell\qquad\text{whenever}\qquad\leg{24n-1}m=-1 .
+\]
+\end{corollary}
+
+\begin{proof}
+The first assertion is $Q_{m,-1}G_{\ell,m}\equiv0$. In both cases $m\equiv1\pmod\ell$, so \eqref{eq:prop} reads
+$24A_m(n)\equiv24n\,p(n)$, and $24$ is a unit modulo $\ell$.
+\end{proof}
+
+\subsection{Two worked instances}
+For $(\ell,m)=(5,11)$ we have $a=7$, $s=384$ and $w=7$. The projected form has level $24\cdot5^2\cdot11^2=72600$,
+the group $\Gamma_{5,11}$ has index $380160$, and $\St_{5,11}=221760$, $J_{5,11}=9224$. The ten classes are
+$\Rset_{5,11}=\{0,4,9,10,15,20,29,40,44,54\}\bmod55$, and
+\[
+  H_{5,11,\eps,t}\equiv24\cdot11\,q^{384}(q^{1320};q^{1320})_\infty^7\,\mathbf A_{\eps,t}(q^{24})\pmod5 .
+\]
+
+For $(\ell,m)=(7,5)$ we have $a=11$, $s=384$, $w=10$ and $\Rset_{7,5}=\{1,12,22,26\}\bmod35$. The level is
+$24\cdot7^2\cdot5^2=29400$, the index of $\Gamma_{7,5}$ is $241920$, and $\St_{7,5}=201600$, $J_{7,5}=8384$.

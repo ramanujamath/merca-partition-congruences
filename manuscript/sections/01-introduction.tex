@@ -1,0 +1,128 @@
+\section{Introduction and results}\label{sec:intro}
+
+Ramanujan's congruences $p(5n+4)\equiv0\pmod5$, $p(7n+5)\equiv0\pmod7$ and $p(11n+6)\equiv0\pmod{11}$ for the
+partition function were among the first signs that partition generating functions have a rigid arithmetic
+structure. Many refinements of partitions satisfy congruences of the same kind, even when their generating
+functions involve a Lambert series rather than a single eta quotient; see for instance
+\cite{Merca26a,Merca26b,BCO,AhlgrenBeckwith,BanerjeeKane}.
+
+\subsection{Merca's statistic}
+Let $p(n)$ be the number of partitions of $n$, with $p(0)=1$ and $p(t)=0$ for $t<0$. For $m\ge1$ and a partition
+$\lambda\vdash n$ let $t_j(\lambda)$ be the multiplicity of the part $j$, and put
+\[
+  A_m(n)=\sum_{\lambda\vdash n}\ \sum_{j\ge1}j\,t_{jm}(\lambda).
+\]
+Thus a part of size $jm$ contributes $j$, and $mA_m(n)$ is the total of all parts divisible by $m$ over all
+partitions of $n$. Marking one part divisible by $m$ gives the Lambert-series identity
+\begin{equation}\label{eq:Am}
+  \sum_{n\ge0}A_m(n)q^n=\frac1{(q;q)_\infty}\sum_{j\ge1}\frac{jq^{mj}}{1-q^{mj}},\qquad
+  A_m(n)=\sum_{r\ge1}\sigma_1(r)\,p(n-mr),
+\end{equation}
+where $(q;q)_\infty=\prod_{r\ge1}(1-q^r)$ and $\sigma_1(r)=\sum_{d\mid r}d$. In Merca's notation
+\cite{Merca24} this is the function $a^{*}_{m,1}(n)$. In Conjectures 9--12 of \cite{Merca24}, Merca recorded
+extensive congruences for $A_m(n)$ modulo $5$, $7$, $11$ and $13$ on unions of arithmetic progressions, given
+as long lists of residues modulo $\ell m$. Congruences for related functions modulo $2$ and $3$ were proved by
+Zhang--Liu--Yao \cite{ZLY} and Xu--Liu--Yao \cite{XLY}.
+
+\subsection{The residue sets}
+The structure of Merca's lists becomes visible after replacing $n$ by $24n-1$. Throughout, $\ell$ and $m$
+denote primes, and for an odd prime $p$ the Legendre symbol $\leg ap$ is $0$ when $p\mid a$. For distinct
+primes $\ell,m\ge5$ put
+\begin{equation}\label{eq:eps}
+  \eps_{\ell,m}=\leg{-1}{m}\leg{m}{\ell},
+\end{equation}
+and let $\Tset_{\ell,m}\subset\Z/\ell\Z$ be $\{0,-m\}$ for $\ell\in\{5,7,11\}$ and $\{-m\}$ for $\ell=13$. Define
+\begin{equation}\label{eq:Rset}
+  \Rset_{\ell,m}=\Bigl\{r\bmod\ell m:\ 24r-1\bmod\ell\in\Tset_{\ell,m},\ \leg{24r-1}{m}=\eps_{\ell,m}\Bigr\}.
+\end{equation}
+
+\begin{proposition}\label{prop:size}
+For distinct primes $\ell,m\ge5$ one has $|\Rset_{\ell,m}|=m-1$ if $\ell\in\{5,7,11\}$ and
+$|\Rset_{\ell,m}|=(m-1)/2$ if $\ell=13$.
+\end{proposition}
+
+\begin{proof}
+The map $r\mapsto24r-1$ is a bijection modulo $\ell$ and modulo $m$. For each prescribed residue of $24r-1$
+modulo $\ell$, exactly $(m-1)/2$ nonzero residues modulo $m$ have the required Legendre symbol, and by the
+Chinese remainder theorem the two choices are independent. There are two prescribed classes modulo $\ell$ in
+the first case and one in the second.
+\end{proof}
+
+\subsection{Main results}
+\begin{theorem}\label{thm:main}
+For each of the nineteen pairs $(\ell,m)$
+\begin{equation}\label{eq:pairs}
+\begin{array}{c|l}
+\ell & m\\\hline
+5 & 7,11,13,17,23,31,37,41,47,61,71\\
+7 & 5,13,19,29,43\\
+11 & 23\\
+13 & 5,7
+\end{array}
+\end{equation}
+one has
+\begin{equation}\label{eq:main}
+  A_m(\ell mn+r)\equiv0\pmod\ell\qquad(n\ge0,\ r\in\Rset_{\ell,m}).
+\end{equation}
+In addition,
+\begin{equation}\label{eq:exceptional}
+  A_2(10n+1)\equiv A_2(10n+4)\equiv0\pmod5,\qquad A_{13}(169n+6)\equiv0\pmod{13}.
+\end{equation}
+\end{theorem}
+
+The residue sets in \eqref{eq:main} agree with Merca's Conjectures 9--12, with one correction: in the list for
+$(\ell,m)=(5,11)$ the residue $22$ must be replaced by $44$ (\cref{rem:correction}).
+
+\begin{theorem}[Quadratic-character proportionalities]\label{thm:prop}
+Let $(\ell,m)$ be one of the nineteen pairs in \eqref{eq:pairs}, $n\ge0$ and $D=24n-1$. If
+\begin{equation}\label{eq:propcond}
+  \leg Dm=\eps_{\ell,m}\qquad\text{and}\qquad\leg D\ell\in\Bigl\{0,\leg{-m}{\ell}\Bigr\},
+\end{equation}
+then
+\begin{equation}\label{eq:prop}
+  24m\,A_m(n)\equiv(m+D)\,p(n)\pmod\ell .
+\end{equation}
+For $(\ell,m)=(5,11)$ and $(11,23)$ the first condition in \eqref{eq:propcond} alone suffices.
+\end{theorem}
+
+The right side of \eqref{eq:prop} need not vanish, so \cref{thm:prop} extends Merca's families. If $D\equiv-m$,
+then \eqref{eq:prop} gives the class $-m\in\Tset_{\ell,m}$ of \cref{thm:main}. If $\ell\in\{5,7,11\}$ and $D\equiv0$,
+then $p(n)\equiv0$ by Ramanujan's congruences, which gives the class $0$. Thus \cref{thm:prop} contains
+\eqref{eq:main}.
+
+\begin{corollary}[The modulo-thirteen family]\label{cor:mod13}
+Let $m\in\{5,7\}$, $D=24n-1$, and suppose that $\leg D{13}\ne1$ and $\leg Dm=-1$ if $m=5$, respectively
+$\leg Dm=1$ if $m=7$. Then
+\begin{equation}\label{eq:mod13}
+  24m\,A_m(n)\equiv(m+24n-1)\,p(n)\pmod{13}.
+\end{equation}
+In particular, for all $n\ge0$,
+\[
+  24A_5(65n+r)\equiv p(65n+r)\ (r=6,32),\qquad 24A_7(91n+r)\equiv p(91n+r)\ (r=32,45,71)\pmod{13}.
+\]
+The case $D\equiv-m\pmod{13}$ recovers the two families of Merca's Conjecture~12.
+\end{corollary}
+
+\begin{remark}[The correction]\label{rem:correction}
+The printed list for $(5,11)$ contains $22$, but
+\[
+  A_{11}(22)=\sigma_1(1)p(11)+\sigma_1(2)p(0)=56+3=59\not\equiv0\pmod5,
+\]
+so the congruence fails already at $n=0$. The correct set is
+\[
+  \Rset_{5,11}=\{0,4,9,10,15,20,29,40,44,54\},
+\]
+and indeed $A_{11}(44)=13380\equiv0\pmod5$.
+More generally, for every pair in \eqref{eq:pairs} the residues $r$ modulo $\ell m$ with
+$A_m(\ell mn+r)\equiv0\pmod\ell$ for all $\ell mn+r\le10^6$ are \emph{exactly} the elements of $\Rset_{\ell,m}$
+(\cref{sec:computations}). So the character description is complete, at least numerically.
+\end{remark}
+
+\subsection{Idea of the proof}
+Modulo $\ell$, the partition generating function is replaced by a holomorphic eta quotient $K_{\ell,m}$ of
+positive integral weight. Multiplying by the weight-two Eisenstein series $E_2(24\tau)-mE_2(24m\tau)$ produces a
+holomorphic form whose coefficients are exactly $24mA_m(n)-(m+24n-1)p(n)$ modulo $\ell$
+(\cref{sec:lift}). A quadratic twist isolates the sign of $\leg{24n-1}{m}$, and a projection isolates the
+residue of $24n-1$ modulo $\ell$ (\cref{sec:projections}). Sturm's theorem then reduces each infinite family to a
+finite computation (\cref{sec:proofs}). The pairs $(5,2)$ and $(13,13)$, where $m$ is not an odd prime
+distinct from $\ell$, need separate arguments (\cref{sec:exceptional}).

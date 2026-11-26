@@ -1,0 +1,62 @@
+\section{Notation and preliminaries}\label{sec:prelim}
+
+\subsection{Series and characters}
+Throughout, $\tau\in\Hp$, $q=e^{2\pi i\tau}$, and $\vth=q\,\frac{d}{dq}$. Generating-function identities may also
+be read formally. For a series $f=\sum c(n)q^n$ we write $\coef nf=c(n)$. Congruences between $q$-series are
+coefficientwise. For a prime $\ell$, $\Z_{(\ell)}$ is the localization of $\Z$ at $\ell$ and $\F_\ell$ the field with
+$\ell$ elements. We write
+\[
+  P(q)=\sum_{n\ge0}p(n)q^n=\frac1{(q;q)_\infty},\qquad S(q)=\sum_{n\ge1}\sigma_1(n)q^n,\qquad
+  \eta(\tau)=q^{1/24}(q;q)_\infty .
+\]
+Then $\vth P=PS$ by logarithmic differentiation, and \eqref{eq:Am} reads $\sum A_m(n)q^n=P(q)S(q^m)$.
+
+For a Dirichlet character $\rho$ and $f=\sum c(n)q^n$, the \emph{twist} is $f\otimes\rho=\sum\rho(n)c(n)q^n$. For
+$r\ge1$ put $f|U_r=\sum c(rn)q^n$ and $f|V_r=\sum c(n)q^{rn}$. If $\rho_0$ is the principal character modulo
+a prime $r$, then $f\otimes\rho_0=f-f|U_rV_r$. For an odd prime $m$ let $\psi_m=\leg{\cdot}{m}$, and for an
+integer $d$ let $\chi_d=\leg{d}{\cdot}$ be the Kronecker character.
+
+\subsection{Modular forms}
+For a level $N$, an integral weight $k$ and a Dirichlet character $\chi$ modulo $N$, $M_k(\G N,\chi)$ and
+$S_k(\G N,\chi)$ denote the holomorphic modular forms and cusp forms. The index is
+$[\SL:\G N]=N\prod_{p\mid N}(1+1/p)$. We use the normalized Eisenstein series
+$E_2=1-24\sum_{n\ge1}\sigma_1(n)q^n$, which is quasimodular, and $E_4,E_6$. For a prime $m$,
+\begin{equation}\label{eq:E2m}
+  E_2(\tau)-mE_2(m\tau)\in M_2(\G m),
+\end{equation}
+because the nonholomorphic correction terms of $E_2$ cancel \cite[Ch.~4]{DiamondShurman}.
+
+We use the following standard facts.
+\begin{enumerate}[label=(F\arabic*)]
+\item\label{F:eta} \emph{Eta quotients} \cite[Thms.~1.64, 1.65]{Ono}. Let
+  $f=\prod_{\delta\mid N}\eta(\delta\tau)^{r_\delta}$ with $k=\frac12\sum r_\delta\in\Z$. If
+  $\sum\delta r_\delta\equiv0$ and $\sum(N/\delta)r_\delta\equiv0\pmod{24}$, then $f$ transforms like a form of weight
+  $k$ on $\G N$ with character $\chi(d)=\leg{(-1)^k s}{d}$, $s=\prod\delta^{r_\delta}$. Its order at the cusp $c/d$,
+  $d\mid N$, is
+  \[
+    \ord_{c/d}f=\frac{N}{24\gcd(d,N/d)\,d}\sum_{\delta\mid N}\frac{\gcd(d,\delta)^2r_\delta}{\delta}.
+  \]
+  If all these orders are nonnegative, $f\in M_k(\G N,\chi)$.
+\item\label{F:twist} \emph{Twisting} \cite[Prop.~3.1]{AtkinLi}. If $f\in M_k(\G N,\chi)$, $\chi$ has conductor
+  $c_\chi$, and $\rho$ is primitive of conductor $r$, then $f\otimes\rho\in M_k(\G{N'},\chi\rho^2)$ with
+  $N'=\lcm(N,rc_\chi,r^2)$. For a prime $r\mid N$, $U_r$ preserves $M_k(\G N,\chi)$ and $V_r$ maps it to
+  $M_k(\G{rN},\chi)$.
+\item\label{F:sturm} \emph{Sturm's theorem} \cite{Sturm}, \cite[Thm.~9.18]{Stein}. Let $\Gamma$ be a
+  congruence subgroup and $f$ a modular form of weight $k$ on $\Gamma$ with trivial character, with
+  coefficients in the ring of integers of a number field. If $\mathfrak p$ is a prime and $\coef nf\in\mathfrak p$ for
+  all $n\le k[\SL:\Gamma]/12$, then $f\equiv0\pmod{\mathfrak p}$.
+\item\label{F:frob} \emph{Frobenius.} $(q^j;q^j)_\infty^\ell\equiv(q^{\ell j};q^{\ell j})_\infty\pmod\ell$.
+\end{enumerate}
+
+\subsection{The partition--Eisenstein identity}
+\begin{lemma}\label{lem:PE}
+For every $m\ge1$, as formal power series over $\Z$,
+\begin{equation}\label{eq:PE}
+  P(q)\bigl(E_2(\tau)-mE_2(m\tau)\bigr)=\sum_{n\ge0}c_m(n)q^n,\qquad c_m(n)=24m\,A_m(n)-(m+24n-1)\,p(n).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Since $E_2=1-24S$ and $\vth P=PS$, the left side equals $(1-m)P-24\vth P+24mP(q)S(q^m)$. Its coefficient at
+$q^n$ is $(1-m-24n)p(n)+24mA_m(n)$.
+\end{proof}

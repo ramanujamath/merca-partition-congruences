@@ -1,0 +1,24 @@
+== residue sets R_{ell,m} ==
+  [ok]   (5,7): |R| = 6; the classes r mod 35 with A_m(35n+r) = 0 for all n <= 28571 are exactly R
+  [ok]   (5,11): |R| = 10; the classes r mod 55 with A_m(55n+r) = 0 for all n <= 18181 are exactly R
+  [ok]   (5,13): |R| = 12; the classes r mod 65 with A_m(65n+r) = 0 for all n <= 15384 are exactly R
+  [ok]   (5,17): |R| = 16; the classes r mod 85 with A_m(85n+r) = 0 for all n <= 11764 are exactly R
+  [ok]   (5,23): |R| = 22; the classes r mod 115 with A_m(115n+r) = 0 for all n <= 8695 are exactly R
+  [ok]   (5,31): |R| = 30; the classes r mod 155 with A_m(155n+r) = 0 for all n <= 6451 are exactly R
+  [ok]   (5,37): |R| = 36; the classes r mod 185 with A_m(185n+r) = 0 for all n <= 5405 are exactly R
+  [ok]   (5,41): |R| = 40; the classes r mod 205 with A_m(205n+r) = 0 for all n <= 4878 are exactly R
+  [ok]   (5,47): |R| = 46; the classes r mod 235 with A_m(235n+r) = 0 for all n <= 4255 are exactly R
+  [ok]   (5,61): |R| = 60; the classes r mod 305 with A_m(305n+r) = 0 for all n <= 3278 are exactly R
+  [ok]   (5,71): |R| = 70; the classes r mod 355 with A_m(355n+r) = 0 for all n <= 2816 are exactly R
+  [ok]   (7,5): |R| = 4; the classes r mod 35 with A_m(35n+r) = 0 for all n <= 28571 are exactly R
+  [ok]   (7,13): |R| = 12; the classes r mod 91 with A_m(91n+r) = 0 for all n <= 10989 are exactly R
+  [ok]   (7,19): |R| = 18; the classes r mod 133 with A_m(133n+r) = 0 for all n <= 7518 are exactly R
+  [ok]   (7,29): |R| = 28; the classes r mod 203 with A_m(203n+r) = 0 for all n <= 4926 are exactly R
+  [ok]   (7,43): |R| = 42; the classes r mod 301 with A_m(301n+r) = 0 for all n <= 3322 are exactly R
+  [ok]   (11,23): |R| = 22; the classes r mod 253 with A_m(253n+r) = 0 for all n <= 3952 are exactly R
+  [ok]   (13,5): |R| = 2; the classes r mod 65 with A_m(65n+r) = 0 for all n <= 15384 are exactly R
+  [ok]   (13,7): |R| = 3; the classes r mod 91 with A_m(91n+r) = 0 for all n <= 10989 are exactly R
+  [ok]   R_(5,11) = [0, 4, 9, 10, 15, 20, 29, 40, 44, 54]
+  [ok]   A_11(22) = p(11) + sigma_1(2) p(0) = 56 + 3 = 59 (not 0 mod 5); A_11(44) = 13380 = 0 mod 5
+  [ok]   R_(7,5) = [1, 12, 22, 26]
+-- residue sets R_{ell,m}: 22 passed, 0 failed

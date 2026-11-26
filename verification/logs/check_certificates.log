@@ -1,0 +1,158 @@
+== distinct-prime pairs: Theorems 1.1 and 1.2 ==
+  [ok]   (5,7): a=11, s=384, k=7, w=9: eta conditions hold, character ((-1)^k m/.) with (-1)^k m = -7 fundamental, all 32 cusp orders >= 0 (min 2)
+  [ok]   (5,7): K = q^s W(q^(24 ell m)) P(q^24) and F = K B_m = q^s W sum R_m(n) q^(24n) mod 5 through q^9984
+  [ok]   (5,7): [SL2:Gamma_(ell,m)] = 161280, Sturm bound B = 120960, cutoff J = 5024
+  [ok]   (5,7): selected indices n <= J: 861 (vanishing), 1291 (proportionality) -- as in Table 1
+  [ok]   (5,7): A_m(n) = 0 mod 5 for all 861 selected n <= J  [finite hypothesis of Thm 3.5]
+  [ok]   (5,7): 24m A_m(n) = (m+24n-1) p(n) mod 5 for all 1291 selected n <= J
+  [ok]   (5,7): both statements hold for all selected n <= 1000000
+  [info] (5,7): proportionality fails at 78.4% of indices outside the allowed classes
+  [ok]   (5,11): a=7, s=384, k=5, w=7: eta conditions hold, character ((-1)^k m/.) with (-1)^k m = -11 fundamental, all 32 cusp orders >= 0 (min 1)
+  [ok]   (5,11): K = q^s W(q^(24 ell m)) P(q^24) and F = K B_m = q^s W sum R_m(n) q^(24n) mod 5 through q^9984
+  [ok]   (5,11): [SL2:Gamma_(ell,m)] = 380160, Sturm bound B = 221760, cutoff J = 9224
+  [ok]   (5,11): selected indices n <= J: 1677 (vanishing), 4192 (proportionality) -- as in Table 1
+  [ok]   (5,11): A_m(n) = 0 mod 5 for all 1677 selected n <= J  [finite hypothesis of Thm 3.5]
+  [ok]   (5,11): 24m A_m(n) = (m+24n-1) p(n) mod 5 for all 4192 selected n <= J
+  [ok]   (5,11): both statements hold for all selected n <= 1000000
+  [info] (5,11): proportionality fails at 77.7% of indices outside the allowed classes
+  [ok]   (5,13): a=17, s=1104, k=10, w=12: eta conditions hold, character ((-1)^k m/.) with (-1)^k m = 13 fundamental, all 32 cusp orders >= 0 (min 3)
+  [ok]   (5,13): K = q^s W(q^(24 ell m)) P(q^24) and F = K B_m = q^s W sum R_m(n) q^(24n) mod 5 through q^10704
+  [ok]   (5,13): [SL2:Gamma_(ell,m)] = 524160, Sturm bound B = 524160, cutoff J = 21794
+  [ok]   (5,13): selected indices n <= J: 4023 (vanishing), 6034 (proportionality) -- as in Table 1
+  [ok]   (5,13): A_m(n) = 0 mod 5 for all 4023 selected n <= J  [finite hypothesis of Thm 3.5]
+  [ok]   (5,13): 24m A_m(n) = (m+24n-1) p(n) mod 5 for all 6034 selected n <= J
+  [ok]   (5,13): both statements hold for all selected n <= 1000000
+  [info] (5,13): proportionality fails at 79.0% of indices outside the allowed classes
+  [ok]   (5,17): a=13, s=1104, k=8, w=10: eta conditions hold, character ((-1)^k m/.) with (-1)^k m = 17 fundamental, all 32 cusp orders >= 0 (min 2)
+  [ok]   (5,17): K = q^s W(q^(24 ell m)) P(q^24) and F = K B_m = q^s W sum R_m(n) q^(24n) mod 5 through q^10704
+  [ok]   (5,17): [SL2:Gamma_(ell,m)] = 881280, Sturm bound B = 734400, cutoff J = 30554
+  [ok]   (5,17): selected indices n <= J: 5753 (vanishing), 8627 (proportionality) -- as in Table 1
+  [ok]   (5,17): A_m(n) = 0 mod 5 for all 5753 selected n <= J  [finite hypothesis of Thm 3.5]
+  [ok]   (5,17): 24m A_m(n) = (m+24n-1) p(n) mod 5 for all 8627 selected n <= J
+  [ok]   (5,17): both statements hold for all selected n <= 1000000
+  [info] (5,17): proportionality fails at 78.5% of indices outside the allowed classes
+  [ok]   (5,23): a=19, s=2184, k=11, w=13: eta conditions hold, character ((-1)^k m/.) with (-1)^k m = -23 fundamental, all 32 cusp orders >= 0 (min 3)
+  [ok]   (5,23): K = q^s W(q^(24 ell m)) P(q^24) and F = K B_m = q^s W sum R_m(n) q^(24n) mod 5 through q^11784
+  [ok]   (5,23): [SL2:Gamma_(ell,m)] = 1589760, Sturm bound B = 1722240, cutoff J = 71669
+  [ok]   (5,23): selected indices n <= J: 13713 (vanishing), 20566 (proportionality) -- as in Table 1
+  [ok]   (5,23): A_m(n) = 0 mod 5 for all 13713 selected n <= J  [finite hypothesis of Thm 3.5]
+  [ok]   (5,23): 24m A_m(n) = (m+24n-1) p(n) mod 5 for all 20566 selected n <= J
+  [ok]   (5,23): both statements hold for all selected n <= 1000000
+  [info] (5,23): proportionality fails at 79.0% of indices outside the allowed classes
+  [ok]   (5,31): a=11, s=1704, k=7, w=9: eta conditions hold, character ((-1)^k m/.) with (-1)^k m = -31 fundamental, all 32 cusp orders >= 0 (min 1)
+  [ok]   (5,31): K = q^s W(q^(24 ell m)) P(q^24) and F = K B_m = q^s W sum R_m(n) q^(24n) mod 5 through q^11304
+  [ok]   (5,31): [SL2:Gamma_(ell,m)] = 2856960, Sturm bound B = 2142720, cutoff J = 89209
+  [ok]   (5,31): selected indices n <= J: 17264 (vanishing), 25895 (proportionality) -- as in Table 1
+  [ok]   (5,31): A_m(n) = 0 mod 5 for all 17264 selected n <= J  [finite hypothesis of Thm 3.5]
+  [ok]   (5,31): 24m A_m(n) = (m+24n-1) p(n) mod 5 for all 25895 selected n <= J
+  [ok]   (5,31): both statements hold for all selected n <= 1000000
+  [info] (5,31): proportionality fails at 79.1% of indices outside the allowed classes
+  [ok]   (5,37): a=17, s=3144, k=10, w=12: eta conditions hold, character ((-1)^k m/.) with (-1)^k m = 37 fundamental, all 32 cusp orders >= 0 (min 2)
+  [ok]   (5,37): K = q^s W(q^(24 ell m)) P(q^24) and F = K B_m = q^s W sum R_m(n) q^(24n) mod 5 through q^12744
+  [ok]   (5,37): [SL2:Gamma_(ell,m)] = 4049280, Sturm bound B = 4049280, cutoff J = 168589
+  [ok]   (5,37): selected indices n <= J: 32806 (vanishing), 49208 (proportionality) -- as in Table 1
+  [ok]   (5,37): A_m(n) = 0 mod 5 for all 32806 selected n <= J  [finite hypothesis of Thm 3.5]
+  [ok]   (5,37): 24m A_m(n) = (m+24n-1) p(n) mod 5 for all 49208 selected n <= J
+  [ok]   (5,37): both statements hold for all selected n <= 1000000
+  [info] (5,37): proportionality fails at 79.0% of indices outside the allowed classes
+  [ok]   (5,41): a=13, s=2664, k=8, w=10: eta conditions hold, character ((-1)^k m/.) with (-1)^k m = 41 fundamental, all 32 cusp orders >= 0 (min 1)
+  [ok]   (5,41): K = q^s W(q^(24 ell m)) P(q^24) and F = K B_m = q^s W sum R_m(n) q^(24n) mod 5 through q^12264
+  [ok]   (5,41): [SL2:Gamma_(ell,m)] = 4959360, Sturm bound B = 4132800, cutoff J = 172089
+  [ok]   (5,41): selected indices n <= J: 33580 (vanishing), 50366 (proportionality) -- as in Table 1
+  [ok]   (5,41): A_m(n) = 0 mod 5 for all 33580 selected n <= J  [finite hypothesis of Thm 3.5]
+  [ok]   (5,41): 24m A_m(n) = (m+24n-1) p(n) mod 5 for all 50366 selected n <= J
+  [ok]   (5,41): both statements hold for all selected n <= 1000000
+  [info] (5,41): proportionality fails at 80.0% of indices outside the allowed classes
+  [ok]   (5,47): a=19, s=4464, k=11, w=13: eta conditions hold, character ((-1)^k m/.) with (-1)^k m = -47 fundamental, all 32 cusp orders >= 0 (min 2)
+  [ok]   (5,47): K = q^s W(q^(24 ell m)) P(q^24) and F = K B_m = q^s W sum R_m(n) q^(24n) mod 5 through q^14064
+  [ok]   (5,47): [SL2:Gamma_(ell,m)] = 6497280, Sturm bound B = 7038720, cutoff J = 293094
+  [ok]   (5,47): selected indices n <= J: 57375 (vanishing), 86057 (proportionality) -- as in Table 1
+  [ok]   (5,47): A_m(n) = 0 mod 5 for all 57375 selected n <= J  [finite hypothesis of Thm 3.5]
+  [ok]   (5,47): 24m A_m(n) = (m+24n-1) p(n) mod 5 for all 86057 selected n <= J
+  [ok]   (5,47): both statements hold for all selected n <= 1000000
+  [info] (5,47): proportionality fails at 79.0% of indices outside the allowed classes
+  [ok]   (5,61): a=17, s=5184, k=10, w=12: eta conditions hold, character ((-1)^k m/.) with (-1)^k m = 61 fundamental, all 32 cusp orders >= 0 (min 1)
+  [ok]   (5,61): K = q^s W(q^(24 ell m)) P(q^24) and F = K B_m = q^s W sum R_m(n) q^(24n) mod 5 through q^14784
+  [ok]   (5,61): [SL2:Gamma_(ell,m)] = 10892160, Sturm bound B = 10892160, cutoff J = 453624
+  [ok]   (5,61): selected indices n <= J: 89236 (vanishing), 133853 (proportionality) -- as in Table 1
+  [ok]   (5,61): A_m(n) = 0 mod 5 for all 89236 selected n <= J  [finite hypothesis of Thm 3.5]
+  [ok]   (5,61): 24m A_m(n) = (m+24n-1) p(n) mod 5 for all 133853 selected n <= J
+  [ok]   (5,61): both statements hold for all selected n <= 1000000
+  [info] (5,61): proportionality fails at 80.0% of indices outside the allowed classes
+  [ok]   (5,71): a=19, s=6744, k=11, w=13: eta conditions hold, character ((-1)^k m/.) with (-1)^k m = -71 fundamental, all 32 cusp orders >= 0 (min 1)
+  [ok]   (5,71): K = q^s W(q^(24 ell m)) P(q^24) and F = K B_m = q^s W sum R_m(n) q^(24n) mod 5 through q^16344
+  [ok]   (5,71): [SL2:Gamma_(ell,m)] = 14722560, Sturm bound B = 15949440, cutoff J = 664279
+  [ok]   (5,71): selected indices n <= J: 130989 (vanishing), 196478 (proportionality) -- as in Table 1
+  [ok]   (5,71): A_m(n) = 0 mod 5 for all 130989 selected n <= J  [finite hypothesis of Thm 3.5]
+  [ok]   (5,71): 24m A_m(n) = (m+24n-1) p(n) mod 5 for all 196478 selected n <= J
+  [ok]   (5,71): both statements hold for all selected n <= 1000000
+  [info] (5,71): proportionality fails at 80.0% of indices outside the allowed classes
+  [ok]   (7,5): a=11, s=384, k=8, w=10: eta conditions hold, character ((-1)^k m/.) with (-1)^k m = 5 fundamental, all 32 cusp orders >= 0 (min 3)
+  [ok]   (7,5): K = q^s W(q^(24 ell m)) P(q^24) and F = K B_m = q^s W sum R_m(n) q^(24n) mod 7 through q^9984
+  [ok]   (7,5): [SL2:Gamma_(ell,m)] = 241920, Sturm bound B = 201600, cutoff J = 8384
+  [ok]   (7,5): selected indices n <= J: 958 (vanishing), 1916 (proportionality) -- as in Table 1
+  [ok]   (7,5): A_m(n) = 0 mod 7 for all 958 selected n <= J  [finite hypothesis of Thm 3.5]
+  [ok]   (7,5): 24m A_m(n) = (m+24n-1) p(n) mod 7 for all 1916 selected n <= J
+  [ok]   (7,5): both statements hold for all selected n <= 1000000
+  [info] (7,5): proportionality fails at 84.7% of indices outside the allowed classes
+  [ok]   (7,13): a=19, s=1728, k=12, w=14: eta conditions hold, character ((-1)^k m/.) with (-1)^k m = 13 fundamental, all 32 cusp orders >= 0 (min 5)
+  [ok]   (7,13): K = q^s W(q^(24 ell m)) P(q^24) and F = K B_m = q^s W sum R_m(n) q^(24n) mod 7 through q^11328
+  [ok]   (7,13): [SL2:Gamma_(ell,m)] = 1467648, Sturm bound B = 1712256, cutoff J = 71272
+  [ok]   (7,13): selected indices n <= J: 9399 (vanishing), 18797 (proportionality) -- as in Table 1
+  [ok]   (7,13): A_m(n) = 0 mod 7 for all 9399 selected n <= J  [finite hypothesis of Thm 3.5]
+  [ok]   (7,13): 24m A_m(n) = (m+24n-1) p(n) mod 7 for all 18797 selected n <= J
+  [ok]   (7,13): both statements hold for all selected n <= 1000000
+  [info] (7,13): proportionality fails at 84.4% of indices outside the allowed classes
+  [ok]   (7,19): a=13, s=1728, k=9, w=11: eta conditions hold, character ((-1)^k m/.) with (-1)^k m = -19 fundamental, all 32 cusp orders >= 0 (min 3)
+  [ok]   (7,19): K = q^s W(q^(24 ell m)) P(q^24) and F = K B_m = q^s W sum R_m(n) q^(24n) mod 7 through q^11328
+  [ok]   (7,19): [SL2:Gamma_(ell,m)] = 3064320, Sturm bound B = 2808960, cutoff J = 116968
+  [ok]   (7,19): selected indices n <= J: 15830 (vanishing), 31660 (proportionality) -- as in Table 1
+  [ok]   (7,19): A_m(n) = 0 mod 7 for all 15830 selected n <= J  [finite hypothesis of Thm 3.5]
+  [ok]   (7,19): 24m A_m(n) = (m+24n-1) p(n) mod 7 for all 31660 selected n <= J
+  [ok]   (7,19): both statements hold for all selected n <= 1000000
+  [info] (7,19): proportionality fails at 85.1% of indices outside the allowed classes
+  [ok]   (7,29): a=11, s=2232, k=8, w=10: eta conditions hold, character ((-1)^k m/.) with (-1)^k m = 29 fundamental, all 32 cusp orders >= 0 (min 2)
+  [ok]   (7,29): K = q^s W(q^(24 ell m)) P(q^24) and F = K B_m = q^s W sum R_m(n) q^(24n) mod 7 through q^11832
+  [ok]   (7,29): [SL2:Gamma_(ell,m)] = 7015680, Sturm bound B = 5846400, cutoff J = 243507
+  [ok]   (7,29): selected indices n <= J: 33586 (vanishing), 67171 (proportionality) -- as in Table 1
+  [ok]   (7,29): A_m(n) = 0 mod 7 for all 33586 selected n <= J  [finite hypothesis of Thm 3.5]
+  [ok]   (7,29): 24m A_m(n) = (m+24n-1) p(n) mod 7 for all 67171 selected n <= J
+  [ok]   (7,29): both statements hold for all selected n <= 1000000
+  [info] (7,29): proportionality fails at 85.7% of indices outside the allowed classes
+  [ok]   (7,43): a=13, s=3912, k=9, w=11: eta conditions hold, character ((-1)^k m/.) with (-1)^k m = -43 fundamental, all 32 cusp orders >= 0 (min 2)
+  [ok]   (7,43): K = q^s W(q^(24 ell m)) P(q^24) and F = K B_m = q^s W sum R_m(n) q^(24n) mod 7 through q^13512
+  [ok]   (7,43): [SL2:Gamma_(ell,m)] = 15257088, Sturm bound B = 13985664, cutoff J = 582573
+  [ok]   (7,43): selected indices n <= J: 81288 (vanishing), 162576 (proportionality) -- as in Table 1
+  [ok]   (7,43): A_m(n) = 0 mod 7 for all 81288 selected n <= J  [finite hypothesis of Thm 3.5]
+  [ok]   (7,43): 24m A_m(n) = (m+24n-1) p(n) mod 7 for all 162576 selected n <= J
+  [ok]   (7,43): both statements hold for all selected n <= 1000000
+  [info] (7,43): proportionality fails at 85.7% of indices outside the allowed classes
+  [ok]   (11,23): a=13, s=3288, k=11, w=13: eta conditions hold, character ((-1)^k m/.) with (-1)^k m = -23 fundamental, all 32 cusp orders >= 0 (min 5)
+  [ok]   (11,23): K = q^s W(q^(24 ell m)) P(q^24) and F = K B_m = q^s W sum R_m(n) q^(24n) mod 11 through q^12888
+  [ok]   (11,23): [SL2:Gamma_(ell,m)] = 17487360, Sturm bound B = 18944640, cutoff J = 789223
+  [ok]   (11,23): selected indices n <= J: 68628 (vanishing), 377455 (proportionality) -- as in Table 1
+  [ok]   (11,23): A_m(n) = 0 mod 11 for all 68628 selected n <= J  [finite hypothesis of Thm 3.5]
+  [ok]   (11,23): 24m A_m(n) = (m+24n-1) p(n) mod 11 for all 377455 selected n <= J
+  [ok]   (11,23): both statements hold for all selected n <= 1000000
+  [info] (11,23): proportionality fails at 90.7% of indices outside the allowed classes
+  [ok]   (13,5): a=17, s=1104, k=14, w=16: eta conditions hold, character ((-1)^k m/.) with (-1)^k m = 5 fundamental, all 32 cusp orders >= 0 (min 9)
+  [ok]   (13,5): K = q^s W(q^(24 ell m)) P(q^24) and F = K B_m = q^s W sum R_m(n) q^(24n) mod 13 through q^10704
+  [ok]   (13,5): [SL2:Gamma_(ell,m)] = 1572480, Sturm bound B = 2096640, cutoff J = 87314
+  [ok]   (13,5): selected indices n <= J: 2687 (vanishing), 18806 (proportionality) -- as in Table 1
+  [ok]   (13,5): A_m(n) = 0 mod 13 for all 2687 selected n <= J  [finite hypothesis of Thm 3.5]
+  [ok]   (13,5): 24m A_m(n) = (m+24n-1) p(n) mod 13 for all 18806 selected n <= J
+  [ok]   (13,5): both statements hold for all selected n <= 1000000
+  [info] (13,5): proportionality fails at 91.6% of indices outside the allowed classes
+  [ok]   (13,7): a=19, s=1728, k=15, w=17: eta conditions hold, character ((-1)^k m/.) with (-1)^k m = -7 fundamental, all 32 cusp orders >= 0 (min 10)
+  [ok]   (13,7): K = q^s W(q^(24 ell m)) P(q^24) and F = K B_m = q^s W sum R_m(n) q^(24n) mod 13 through q^11328
+  [ok]   (13,7): [SL2:Gamma_(ell,m)] = 2935296, Sturm bound B = 4158336, cutoff J = 173192
+  [ok]   (13,7): selected indices n <= J: 5710 (vanishing), 39967 (proportionality) -- as in Table 1
+  [ok]   (13,7): A_m(n) = 0 mod 13 for all 5710 selected n <= J  [finite hypothesis of Thm 3.5]
+  [ok]   (13,7): 24m A_m(n) = (m+24n-1) p(n) mod 13 for all 39967 selected n <= J
+  [ok]   (13,7): both statements hold for all selected n <= 1000000
+  [info] (13,7): proportionality fails at 92.1% of indices outside the allowed classes
+  [ok]   (5,11) all classes: level 14520, Sturm bound 22176, cutoff 908, 412 checks, all vanish
+  [ok]   (5,11): m = 1 mod 5 and A_m(n) = n p(n) mod 5 whenever ((24n-1)/11) = -1, n <= 1000000
+  [ok]   (11,23) all classes: level 139656, Sturm bound 344448, cutoff 14215, 6799 checks, all vanish
+  [ok]   (11,23): m = 1 mod 11 and A_m(n) = n p(n) mod 11 whenever ((24n-1)/23) = -1, n <= 1000000
+-- distinct-prime pairs: Theorems 1.1 and 1.2: 137 passed, 0 failed
